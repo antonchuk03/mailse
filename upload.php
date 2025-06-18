@@ -1,16 +1,20 @@
 <?php
 header('Content-Type: application/json');
 
-// Create uploads directory if it doesn't exist
-$uploadDir = 'images/uploads/';
+// Create uploads directory if it doesn't exist. Use an
+// absolute path so uploads work regardless of the current
+// working directory of the PHP process.
+$uploadDir = __DIR__ . '/images/uploads/';
 if (!file_exists($uploadDir)) {
     mkdir($uploadDir, 0777, true);
 }
 
 if (isset($_FILES['image'])) {
     $file = $_FILES['image'];
-    $fileName = time() . '_' . basename($file['name']);
+    $fileName   = time() . '_' . basename($file['name']);
     $targetPath = $uploadDir . $fileName;
+    // Path that will be returned to the client (relative for use in the URLs)
+    $publicPath = 'images/uploads/' . $fileName;
 
     // Validate file type
     $allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
@@ -26,7 +30,7 @@ if (isset($_FILES['image'])) {
     }
 
     if (move_uploaded_file($file['tmp_name'], $targetPath)) {
-        echo json_encode(['success' => true, 'path' => $targetPath]);
+        echo json_encode(['success' => true, 'path' => $publicPath]);
     } else {
         echo json_encode(['success' => false, 'message' => 'Failed to upload file']);
     }
