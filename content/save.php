@@ -1,7 +1,7 @@
 <?php
-// Показуємо усі помилки під час відладки
-ini_set('display_errors', 1);
-error_reporting(E_ALL);
+ini_set('display_errors', 0);
+ini_set('log_errors', 1);
+ini_set('error_log', __DIR__ . '/save_error.log');
 
 header('Content-Type: application/json');
 
@@ -10,11 +10,7 @@ header('Content-Type: application/json');
  */
 function log_diag(string $msg): void
 {
-    file_put_contents(
-        __DIR__ . '/log.txt',
-        date('[Y-m-d H:i:s] ') . $msg . PHP_EOL,
-        FILE_APPEND
-    );
+    /* no-op for production */
 }
 
 // ----- 1. Перевірка типу даних --------------------------------------------
@@ -91,10 +87,10 @@ $written = file_put_contents(
 );
 
 if ($written !== false) {
-    log_diag('Write OK (' . $written . ' bytes)');
     echo json_encode(['success' => true]);
 } else {
-    log_diag('Write failed');
-    echo json_encode(['success' => false, 'message' => 'Write failed']);
+    echo json_encode(['success' => false, 'message' => 'Failed to write JSON']);
+    error_log('[save] cannot write to ' . $file);
+    exit;
 }
 ?>
