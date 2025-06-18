@@ -17,9 +17,27 @@ if (isset($_FILES['image'])) {
     $publicPath = 'images/uploads/' . $fileName;
 
     // Validate file type
-    $allowedTypes = ['image/jpeg', 'image/png', 'image/gif'];
-    if (!in_array($file['type'], $allowedTypes)) {
-        echo json_encode(['success' => false, 'message' => 'Invalid file type. Only JPG, PNG and GIF allowed.']);
+    $allowed = [
+        'image/jpeg', 'image/pjpeg',        // .jpg
+        'image/png',  'image/x-png',        // .png
+        'image/gif',                        // .gif
+    ];
+
+    $realMime = finfo_file(finfo_open(FILEINFO_MIME_TYPE), $file['tmp_name']);
+    if ($file['error'] !== UPLOAD_ERR_OK) {
+        log_diag('UPLOAD_ERR code = '.$file['error']);
+        echo json_encode(['success'=>false,'message'=>'Upload error code '.$file['error']]);
+        exit;
+    }
+
+    if (!move_uploaded_file($file['tmp_name'], $targetPath)) {
+        log_diag('move_uploaded_file failed: '.$file['tmp_name'].' -> '.$targetPath);
+        echo json_encode(['success'=>false,'message'=>'Failed to move file']);
+        exit;
+    }
+
+    if (!in_array($realMime, $allowed, true)) {
+        echo json_encode(['success'=>false,'message'=>'Invalid file type. Only JPG, PNG and GIF allowed.']);
         exit;
     }
 
