@@ -1,6 +1,8 @@
 <?php
 header('Content-Type: application/json');
-
+ini_set('display_errors', 0);          // показувати у відповіді
+ini_set('log_errors', 1);              // писати у лог
+ini_set('error_log', __DIR__.'/upload_error.log');
 // Create uploads directory if it doesn't exist. Use an
 // absolute path so uploads work regardless of the current
 // working directory of the PHP process.
@@ -10,6 +12,8 @@ if (!file_exists($uploadDir)) {
 }
 
 if (isset($_FILES['image'])) {
+    
+
     $file = $_FILES['image'];
     $fileName   = time() . '_' . basename($file['name']);
     $targetPath = $uploadDir . $fileName;
@@ -32,6 +36,7 @@ if (isset($_FILES['image'])) {
 
     if (!move_uploaded_file($file['tmp_name'], $targetPath)) {
         log_diag('move_uploaded_file failed: '.$file['tmp_name'].' -> '.$targetPath);
+        error_log('[upload] move_uploaded_file failed: '.json_encode(error_get_last()));
         echo json_encode(['success'=>false,'message'=>'Failed to move file']);
         exit;
     }
