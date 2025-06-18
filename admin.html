@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <link rel="stylesheet" href="./css/private.css" />
+  </head>
+  <body onload="checkAuth()">
+    <header>
+      <h1>Admin Panel</h1>
+      <nav>
+        <a href="admin.html">Manage Works</a>
+        <a href="admin.html#blog">Manage Blog</a>
+        <a href="admin.html#events">Manage Events</a>
+        <button onclick="logout()" class="logout-btn">Logout</button>
+      </nav>
+    </header>
+
+    <div class="container">
+      <section id="works">
+        <h2>Manage Works</h2>
+        <form id="addWorkForm" enctype="multipart/form-data">
+          <input type="text" id="workTitle" placeholder="Work Title" required />
+          <input
+            type="text"
+            id="workTechnologies"
+            placeholder="Technologies Used"
+            required
+          />
+          <input
+            type="text"
+            id="workMainDescription"
+            placeholder="Main Description"
+            required
+          />
+          <textarea
+            id="workDescription"
+            placeholder="Description"
+            required
+          ></textarea>
+          <input
+            type="url"
+            id="workLinkProject"
+            placeholder="Discord Link (https://example.com)"
+            pattern="https://.*"
+            required
+          />
+          <input
+            type="url"
+            id="workLinkCode"
+            placeholder="Twitter Link (https://example.com)"
+            pattern="https://.*"
+            required
+          />
+          <input type="file" id="workImage" accept="image/*" />
+          <button type="submit">Add Work</button>
+        </form>
+
+        <div id="worksList" class="worksList"></div>
+        <!-- List of Works -->
+      </section>
+
+      <section id="blog">
+        <h2>Manage Blog</h2>
+        <form id="addBlogForm" enctype="multipart/form-data">
+          <input
+            type="text"
+            id="blogCategories"
+            placeholder="Categories (comma separated)"
+            required
+          />
+          <input type="text" id="blogTitle" placeholder="Blog Title" required />
+          <input type="date" id="blogDate" placeholder="Date" required />
+          <input
+            type="number"
+            id="blogReadTime"
+            placeholder="Read Time (number)"
+            required
+          />
+          <textarea
+            id="blogContent"
+            placeholder="Blog Content"
+            required
+          ></textarea>
+          <input type="file" id="blogImage" accept="image/*" />
+          <button type="submit">Add Blog</button>
+        </form>
+
+        <div id="blogList" class="blogList"></div>
+        <!-- List of Blog Posts -->
+      </section>
+
+      <section id="events">
+        <h2>Manage Events</h2>
+        <form id="addEventForm">
+          <input
+            type="text"
+            id="eventTitle"
+            placeholder="Event Title"
+            required
+          />
+          <select id="eventType" required>
+            <option value="">Select Event Type</option>
+            <option value="workshop">Workshop</option>
+            <option value="ama">AMA</option>
+            <option value="game">Game</option>
+            <option value="jointevent">Joint event</option>
+            <option value="meetup">Meetup</option>
+          </select>
+          <input type="date" id="eventDate" required />
+          <div class="event-time">
+            <input type="time" id="eventStartTime" required />
+            <span>-</span>
+            <input type="time" id="eventEndTime" required />
+          </div>
+          <input
+            type="text"
+            id="eventPlace"
+            placeholder="Event Location"
+            required
+          />
+          <textarea
+            id="eventDescription"
+            placeholder="Event Description"
+            required
+          ></textarea>
+          <button type="submit">Add Event</button>
+        </form>
+        <div id="eventsList" class="eventsList"></div>
+      </section>
+    </div>
+
+    <script src="js/admin.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="./js/verifyAdmin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,395 @@
+2025-06-15 16:51:22 | Type: 'works'
+2025-06-15 16:51:22 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"test","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999082_d.png"}
+2025-06-15 16:51:22 | Target file: works.json
+2025-06-15 16:51:22 | Existing file corrupted or not array
+2025-06-15 16:51:22 | Write result: 330
+2025-06-15 16:51:22 | Write success
+2025-06-15 16:57:07 | Type: 'works'
+2025-06-15 16:57:07 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"3","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999427_d.png"}
+2025-06-15 16:57:07 | Target file: works.json
+2025-06-15 16:57:07 | Existing file corrupted or not array
+2025-06-15 16:57:07 | Write result: 327
+2025-06-15 16:57:07 | Write success
+2025-06-15 16:59:37 | Type: 'works'
+2025-06-15 16:59:37 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"dsa","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999577_dd.jpg"}
+2025-06-15 16:59:37 | Target file: works.json
+2025-06-15 16:59:37 | Existing file corrupted or not array
+2025-06-15 16:59:37 | Write result: 330
+2025-06-15 16:59:37 | Write success
+2025-06-15 17:00:56 | Type: 'works'
+2025-06-15 17:00:56 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"dsdsa","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999656_dd.jpg"}
+2025-06-15 17:00:56 | Target file: works.json
+2025-06-15 17:00:56 | Existing file corrupted or not array
+2025-06-15 17:00:56 | Write result: 332
+2025-06-15 17:00:56 | Write success
+2025-06-15 17:02:02 | Type: 'works'
+2025-06-15 17:02:02 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"dsda","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999722_dd.jpg"}
+2025-06-15 17:02:02 | Target file: works.json
+2025-06-15 17:02:02 | Existing file corrupted or not array
+2025-06-15 17:02:02 | Write result: 331
+2025-06-15 17:02:02 | Write success
+2025-06-15 17:03:19 | Type: 'works'
+2025-06-15 17:03:19 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"dsda","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1749999799_dd.jpg"}
+2025-06-15 17:03:19 | Target file: works.json
+2025-06-15 17:03:19 | Existing file corrupted or not array
+2025-06-15 17:03:19 | Write result: 331
+2025-06-15 17:03:19 | Write success
+2025-06-16 19:08:36 | Type: 'works'
+2025-06-16 19:08:36 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"dsad","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750093716_dd.jpg"}
+2025-06-16 19:08:36 | Target file: works.json
+2025-06-16 19:08:36 | Existing file corrupted or not array
+2025-06-16 19:08:36 | Write result: 331
+2025-06-16 19:08:36 | Write success
+2025-06-17 15:50:55 | Type: 'works'
+2025-06-17 15:50:55 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"віффі","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168255_dd.jpg"}
+2025-06-17 15:50:55 | Target file: works.json
+2025-06-17 15:50:55 | Existing file corrupted or not array
+2025-06-17 15:50:55 | Write result: 357
+2025-06-17 15:50:55 | Write success
+2025-06-17 15:51:56 | Type: 'works'
+2025-06-17 15:51:56 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"віфвфі","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168316_dd.jpg"}
+2025-06-17 15:51:56 | Target file: works.json
+2025-06-17 15:51:56 | Write result: 718
+2025-06-17 15:51:56 | Write success
+2025-06-17 15:52:35 | Type: 'works'
+2025-06-17 15:52:35 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"віффі","description":"dsa","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168355_dd.jpg"}
+2025-06-17 15:52:35 | Target file: works.json
+2025-06-17 15:52:35 | Write result: 1073
+2025-06-17 15:52:35 | Write success
+2025-06-17 15:53:13 | Type: 'works'
+2025-06-17 15:53:13 | Raw input: {"title":"dsada","technologies":["dsadas"],"maindescription":"dsadas","description":"dsadas","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168393_dd.jpg"}
+2025-06-17 15:53:13 | Target file: works.json
+2025-06-17 15:53:13 | Existing file corrupted or not array
+2025-06-17 15:53:13 | Write result: 336
+2025-06-17 15:53:13 | Write success
+2025-06-17 15:54:36 | Type: 'works'
+2025-06-17 15:54:36 | Raw input: {"title":"вфівф","technologies":["віфвф"],"maindescription":"віфвфі","description":"вфівфі","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168476_dd.jpg"}
+2025-06-17 15:54:36 | Target file: works.json
+2025-06-17 15:54:36 | Write result: 779
+2025-06-17 15:54:36 | Write success
+2025-06-17 15:55:14 | Type: 'works'
+2025-06-17 15:55:14 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"віфв","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168514_dd.jpg"}
+2025-06-17 15:55:14 | Target file: works.json
+2025-06-17 15:55:14 | Existing file corrupted or not array
+2025-06-17 15:55:14 | Write result: 351
+2025-06-17 15:55:14 | Write success
+2025-06-17 15:55:29 | Type: 'works'
+2025-06-17 15:55:29 | Raw input: {"title":"test job2","technologies":["c++"],"maindescription":"dev","description":"dsa","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168529_dd.jpg"}
+2025-06-17 15:55:29 | Target file: works.json
+2025-06-17 15:55:29 | Write result: 680
+2025-06-17 15:55:29 | Write success
+2025-06-17 15:57:16 | Type: 'works'
+2025-06-17 15:57:16 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"віфвф","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168636_dd.jpg"}
+2025-06-17 15:57:16 | Target file: works.json
+2025-06-17 15:57:16 | Existing file corrupted or not array
+2025-06-17 15:57:16 | Write result: 357
+2025-06-17 15:57:16 | Write success
+2025-06-17 15:59:28 | Type: 'works'
+2025-06-17 15:59:28 | Raw input: {"title":"dsada","technologies":["dsadasdsad"],"maindescription":"dsadas","description":"dsada","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168768_dd.jpg"}
+2025-06-17 15:59:28 | Target file: works.json
+2025-06-17 15:59:28 | Write result: 694
+2025-06-17 15:59:28 | Write success
+2025-06-17 16:02:54 | Type: 'works'
+2025-06-17 16:02:54 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"d","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750168974_dd.jpg"}
+2025-06-17 16:02:54 | Target file: works.json
+2025-06-17 16:02:54 | Write result: 1020
+2025-06-17 16:02:54 | Write success
+2025-06-17 16:05:03 | Type: 'blogs'
+2025-06-17 16:05:03 | Raw input: {"categories":["dsada"],"title":"dad","date":"2025-06-12","readTime":"45","content":"9","image":"images/uploads/1750169103_dd.jpg"}
+2025-06-17 16:05:03 | Target file: blogs.json
+2025-06-17 16:05:03 | Existing file corrupted or not array
+2025-06-17 16:05:03 | Write result: 228
+2025-06-17 16:05:03 | Write success
+2025-06-17 16:06:29 | Type: 'works'
+2025-06-17 16:06:29 | Raw input: {"title":"hello from dimka","technologies":["c++"],"maindescription":"test","description":"123","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750169189_dd.jpg"}
+2025-06-17 16:06:29 | Target file: works.json
+2025-06-17 16:06:29 | Write result: 339
+2025-06-17 16:06:29 | Write success
+2025-06-17 16:06:54 | Type: 'works'
+2025-06-17 16:06:54 | Raw input: {}
+2025-06-17 16:06:54 | Invalid JSON
+2025-06-17 16:06:54 | Type: 'works'
+2025-06-17 16:06:54 | Raw input: {}
+2025-06-17 16:06:54 | Invalid JSON
+2025-06-17 16:11:04 | Type: 'works'
+2025-06-17 16:11:04 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750169464_dd.jpg"}
+2025-06-17 16:11:04 | Target file: works.json
+2025-06-17 16:11:04 | Added new entry
+2025-06-17 16:11:04 | Write result: 329
+2025-06-17 16:11:04 | Write success
+2025-06-17 16:11:19 | Type: 'works'
+2025-06-17 16:11:19 | Raw input: {}
+2025-06-17 16:11:19 | Invalid JSON
+2025-06-17 16:11:19 | Type: 'works'
+2025-06-17 16:11:19 | Raw input: {"title":"test job-edit-test","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750169464_dd.jpg"}
+2025-06-17 16:11:19 | Target file: works.json
+2025-06-17 16:11:19 | Added new entry
+2025-06-17 16:11:19 | Write result: 666
+2025-06-17 16:11:19 | Write success
+2025-06-17 16:11:33 | Type: 'works'
+2025-06-17 16:11:33 | Raw input: {}
+2025-06-17 16:11:33 | Invalid JSON
+2025-06-17 16:11:34 | Type: 'works'
+2025-06-17 16:11:34 | Raw input: {}
+2025-06-17 16:11:34 | Invalid JSON
+2025-06-17 16:11:35 | Type: 'works'
+2025-06-17 16:11:35 | Raw input: {}
+2025-06-17 16:11:35 | Invalid JSON
+2025-06-17 16:11:35 | Type: 'works'
+2025-06-17 16:11:35 | Raw input: {}
+2025-06-17 16:11:35 | Invalid JSON
+2025-06-17 16:11:36 | Type: 'works'
+2025-06-17 16:11:36 | Raw input: {}
+2025-06-17 16:11:36 | Invalid JSON
+2025-06-17 16:11:37 | Type: 'works'
+2025-06-17 16:11:37 | Raw input: {}
+2025-06-17 16:11:37 | Invalid JSON
+2025-06-17 16:11:39 | Type: 'works'
+2025-06-17 16:11:39 | Raw input: {}
+2025-06-17 16:11:39 | Invalid JSON
+2025-06-17 16:11:40 | Type: 'works'
+2025-06-17 16:11:40 | Raw input: {}
+2025-06-17 16:11:40 | Invalid JSON
+2025-06-17 16:12:29 | Type: 'works'
+2025-06-17 16:12:29 | Raw input: {}
+2025-06-17 16:12:29 | Invalid JSON
+2025-06-17 16:12:30 | Type: 'works'
+2025-06-17 16:12:30 | Raw input: {}
+2025-06-17 16:12:30 | Invalid JSON
+2025-06-17 16:21:10 | Type: 'works'
+2025-06-17 16:21:10 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"ро","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170070_dd.jpg"}
+2025-06-17 16:21:10 | Target file: works.json
+2025-06-17 16:21:10 | Added new entry
+2025-06-17 16:21:10 | Write result: 331
+2025-06-17 16:21:10 | Write success
+2025-06-17 16:21:52 | Type: 'works'
+2025-06-17 16:21:52 | Raw input: {}
+2025-06-17 16:21:52 | Invalid JSON
+2025-06-17 16:21:52 | Type: 'works'
+2025-06-17 16:21:52 | Raw input: {"title":"test job-в","technologies":["c++"],"maindescription":"dev","description":"ро","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170070_dd.jpg"}
+2025-06-17 16:21:52 | Target file: works.json
+2025-06-17 16:21:52 | Added new entry
+2025-06-17 16:21:52 | Write result: 663
+2025-06-17 16:21:52 | Write success
+2025-06-17 16:22:00 | Type: 'works'
+2025-06-17 16:22:00 | Raw input: {}
+2025-06-17 16:22:00 | Invalid JSON
+2025-06-17 16:22:00 | Type: 'works'
+2025-06-17 16:22:00 | Raw input: {}
+2025-06-17 16:22:00 | Invalid JSON
+2025-06-17 16:26:24 | Type: 'works'
+2025-06-17 16:26:24 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170384_dd.jpg"}
+2025-06-17 16:26:24 | Target file: works.json
+2025-06-17 16:26:24 | Added new entry
+2025-06-17 16:26:24 | Write result: 329
+2025-06-17 16:26:24 | Write success
+2025-06-17 16:26:34 | Type: 'works'
+2025-06-17 16:26:34 | Raw input: {}
+2025-06-17 16:26:34 | Invalid JSON
+2025-06-17 16:26:34 | Type: 'works'
+2025-06-17 16:26:34 | Raw input: {"title":"test job-t","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170384_dd.jpg"}
+2025-06-17 16:26:34 | Target file: works.json
+2025-06-17 16:26:34 | Added new entry
+2025-06-17 16:26:34 | Write result: 658
+2025-06-17 16:26:34 | Write success
+2025-06-17 16:29:14 | Type: 'works'
+2025-06-17 16:29:14 | Raw input: {"title":"test job-еуіе","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170384_dd.jpg"}
+2025-06-17 16:29:14 | Target file: works.json
+2025-06-17 16:29:14 | Edited index 0
+2025-06-17 16:29:14 | Write result: 667
+2025-06-17 16:29:14 | Write success
+2025-06-17 16:29:21 | Type: 'works'
+2025-06-17 16:29:21 | Raw input: {}
+2025-06-17 16:29:21 | Invalid JSON
+2025-06-17 16:29:48 | Type: 'works'
+2025-06-17 16:29:48 | Raw input: {"title":"test job-test","technologies":["c++"],"maindescription":"dev","description":"в","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750170384_dd.jpg"}
+2025-06-17 16:29:48 | Target file: works.json
+2025-06-17 16:29:48 | Edited index 1
+2025-06-17 16:29:48 | Write result: 670
+2025-06-17 16:29:48 | Write success
+2025-06-17 16:31:02 | Type: 'works'
+2025-06-17 16:31:02 | Raw input: {}
+2025-06-17 16:31:02 | Invalid JSON
+2025-06-17 16:31:02 | Type: 'works'
+2025-06-17 16:31:02 | Raw input: {}
+2025-06-17 16:31:02 | Invalid JSON
+2025-06-17 16:31:03 | Type: 'works'
+2025-06-17 16:31:03 | Raw input: {}
+2025-06-17 16:31:03 | Invalid JSON
+2025-06-17 16:31:11 | Type: 'works'
+2025-06-17 16:31:11 | Raw input: {}
+2025-06-17 16:31:11 | Invalid JSON
+2025-06-17 16:31:23 | Type: 'works'
+2025-06-17 16:31:23 | Raw input: {}
+2025-06-17 16:31:23 | Invalid JSON
+2025-06-17 16:31:26 | Type: 'works'
+2025-06-17 16:31:26 | Raw input: {}
+2025-06-17 16:31:26 | Invalid JSON
+2025-06-17 16:33:26 | Type: 'works'
+2025-06-17 16:33:26 | Raw input: {}
+2025-06-17 16:33:26 | Invalid JSON
+2025-06-17 16:33:27 | Type: 'works'
+2025-06-17 16:33:27 | Raw input: {}
+2025-06-17 16:33:27 | Invalid JSON
+2025-06-17 16:34:05 | Type: 'works'
+2025-06-17 16:34:05 | Raw input: {}
+2025-06-17 16:34:05 | Invalid JSON
+2025-06-17 16:34:06 | Type: 'works'
+2025-06-17 16:34:06 | Raw input: {}
+2025-06-17 16:34:06 | Invalid JSON
+2025-06-17 16:34:06 | Type: 'works'
+2025-06-17 16:34:06 | Raw input: {}
+2025-06-17 16:34:06 | Invalid JSON
+2025-06-17 16:34:57 | Type: 'works'
+2025-06-17 16:34:57 | Raw input: {}
+2025-06-17 16:34:57 | Invalid JSON
+2025-06-17 16:34:58 | Type: 'works'
+2025-06-17 16:34:58 | Raw input: {}
+2025-06-17 16:34:58 | Invalid JSON
+2025-06-17 16:34:58 | Type: 'works'
+2025-06-17 16:34:58 | Raw input: {}
+2025-06-17 16:34:58 | Invalid JSON
+2025-06-17 16:34:59 | Type: 'works'
+2025-06-17 16:34:59 | Raw input: {}
+2025-06-17 16:34:59 | Invalid JSON
+2025-06-17 16:34:59 | Type: 'works'
+2025-06-17 16:34:59 | Raw input: {}
+2025-06-17 16:34:59 | Invalid JSON
+2025-06-17 16:35:01 | Type: 'works'
+2025-06-17 16:35:01 | Raw input: {}
+2025-06-17 16:35:01 | Invalid JSON
+2025-06-17 16:35:01 | Type: 'works'
+2025-06-17 16:35:01 | Raw input: {}
+2025-06-17 16:35:01 | Invalid JSON
+2025-06-17 16:35:01 | Type: 'works'
+2025-06-17 16:35:01 | Raw input: {}
+2025-06-17 16:35:01 | Invalid JSON
+2025-06-17 16:35:01 | Type: 'works'
+2025-06-17 16:35:01 | Raw input: {}
+2025-06-17 16:35:01 | Invalid JSON
+2025-06-17 16:35:01 | Type: 'works'
+2025-06-17 16:35:01 | Raw input: {}
+2025-06-17 16:35:01 | Invalid JSON
+2025-06-17 16:35:02 | Type: 'works'
+2025-06-17 16:35:02 | Raw input: {}
+2025-06-17 16:35:02 | Invalid JSON
+2025-06-17 16:36:41 | Type: 'works'
+2025-06-17 16:36:41 | Raw input: {}
+2025-06-17 16:36:41 | Target file: works.json
+2025-06-17 16:36:41 | Deleted index 1
+2025-06-17 16:36:41 | Write result: 338
+2025-06-17 16:36:41 | Write success
+2025-06-17 16:36:58 | Type: 'blogs'
+2025-06-17 16:36:58 | Raw input: {"categories":["dsada"],"title":"dad","date":"2025-05-28","readTime":"2","content":"вівф","image":"images/uploads/1750171018_00017-3210480707.png"}
+2025-06-17 16:36:58 | Target file: blogs.json
+2025-06-17 16:36:58 | Added new entry
+2025-06-17 16:36:58 | Write result: 248
+2025-06-17 16:36:58 | Write success
+2025-06-17 16:37:15 | Type: 'blogs'
+2025-06-17 16:37:15 | Raw input: {}
+2025-06-17 16:37:15 | Target file: blogs.json
+2025-06-17 16:37:15 | Deleted index 0
+2025-06-17 16:37:15 | Write result: 2
+2025-06-17 16:37:15 | Write success
+2025-06-17 16:37:15 | Type: 'blogs'
+2025-06-17 16:37:15 | Raw input: {"categories":["dsada-еуіе"],"title":"dad","date":"2025-05-28","readTime":"2","content":"вівф","image":"images/uploads/1750171018_00017-3210480707.png"}
+2025-06-17 16:37:15 | Target file: blogs.json
+2025-06-17 16:37:15 | Added new entry
+2025-06-17 16:37:15 | Write result: 257
+2025-06-17 16:37:15 | Write success
+2025-06-17 16:37:18 | Type: 'blogs'
+2025-06-17 16:37:18 | Raw input: {}
+2025-06-17 16:37:18 | Target file: blogs.json
+2025-06-17 16:37:18 | Deleted index 0
+2025-06-17 16:37:18 | Write result: 2
+2025-06-17 16:37:18 | Write success
+2025-06-17 16:37:21 | Type: 'works'
+2025-06-17 16:37:21 | Raw input: {}
+2025-06-17 16:37:21 | Target file: works.json
+2025-06-17 16:37:21 | Deleted index 0
+2025-06-17 16:37:21 | Write result: 2
+2025-06-17 16:37:21 | Write success
+2025-06-17 16:37:59 | Type: 'works'
+2025-06-17 16:37:59 | Raw input: {"title":"test job","technologies":["c++"],"maindescription":"dev","description":"віфв","linkproject":"https://discord.com/download","linkcode":"https://discord.com/download","image":"images/uploads/1750171079_dd.jpg"}
+2025-06-17 16:37:59 | Target file: works.json
+2025-06-17 16:37:59 | Added new entry
+2025-06-17 16:37:59 | Write result: 335
+2025-06-17 16:37:59 | Write success
+2025-06-18 08:32:13 | Type: 'works'
+2025-06-18 08:32:13 | Raw input: {"title":"64eu","technologies":["5euy"," u6 "],"maindescription":"r6t4ude","description":"53eu7 5rfuy y 5ua d34e5","linkproject":"https://webflow.com/","linkcode":"https://webflow.com/","image":"images/uploads/1750228333_7af7ecc379c1e43d5ee45b02714366f7.jpg"}
+2025-06-18 08:32:13 | Target file: works.json
+2025-06-18 08:32:13 | Added new entry
+2025-06-18 08:32:13 | Write result: 718
+2025-06-18 08:32:13 | Write success
+2025-06-18 08:32:44 | Type: 'blogs'
+2025-06-18 08:32:44 | Raw input: {"categories":["6r6r6r4is"],"title":"5r7o ","date":"2025-06-19","readTime":"5","content":"r4fso67kiu,.ld86  rf567 i r64f iw rf6i ","image":"images/uploads/1750228364_0b7bc5cd95d16749bdbcb9db4035efee.jpg"}
+2025-06-18 08:32:44 | Target file: blogs.json
+2025-06-18 08:32:44 | Added new entry
+2025-06-18 08:32:44 | Write result: 301
+2025-06-18 08:32:44 | Write success
+2025-06-18 08:33:22 | Type: 'events'
+2025-06-18 08:33:22 | Raw input: {"title":"FIRST","type":"workshop","date":"2025-05-23","startTime":"16:00","endTime":"17:00","place":"Online","description":"re6ju re64ji e5r3fu"}
+2025-06-18 08:33:22 | Target file: events.json
+2025-06-18 08:33:22 | Added new entry
+2025-06-18 08:33:22 | Write result: 229
+2025-06-18 08:33:22 | Write success
+2025-06-18 08:41:00 | Type: 'events'
+2025-06-18 08:41:00 | Raw input: {"title":"kinolj","type":"game","date":"2025-05-22","startTime":"12:00","endTime":"13:00","place":"Online","description":"jbno;hjnikl"}
+2025-06-18 08:41:00 | Target file: events.json
+2025-06-18 08:41:00 | Added new entry
+2025-06-18 08:41:00 | Write result: 445
+2025-06-18 08:41:00 | Write success
+2025-06-18 08:45:35 | Type: 'blogs'
+2025-06-18 08:45:35 | Raw input: {}
+2025-06-18 08:45:35 | Target file: blogs.json
+2025-06-18 08:45:35 | Deleted index 0
+2025-06-18 08:45:35 | Write result: 2
+2025-06-18 08:45:35 | Write success
+2025-06-18 08:45:35 | Type: 'blogs'
+2025-06-18 08:45:35 | Raw input: {"categories":["6r6r6r4is"],"title":"5r7o ","date":"2025-06-19","readTime":"5","content":"r4fso67kiu,.ld86  rf567 i r64f iw rf6i ","image":"images/uploads/1750229135_a16cdf28cac42f5bba366e31d8176d1e.jpg"}
+2025-06-18 08:45:35 | Target file: blogs.json
+2025-06-18 08:45:35 | Added new entry
+2025-06-18 08:45:35 | Write result: 301
+2025-06-18 08:45:35 | Write success
+2025-06-18 08:45:45 | Type: 'blogs'
+2025-06-18 08:45:45 | Raw input: {}
+2025-06-18 08:45:45 | Target file: blogs.json
+2025-06-18 08:45:45 | Deleted index 0
+2025-06-18 08:45:45 | Write result: 2
+2025-06-18 08:45:45 | Write success
+2025-06-18 08:45:45 | Type: 'blogs'
+2025-06-18 08:45:45 | Raw input: {"categories":["6r6r6r4is"],"title":"5r7o ","date":"2025-06-19","readTime":"5","content":"r4fso67kiu,.ld86  rf567 i r64f iw rf6i ","image":"images/uploads/1750229145_6f535be82a7edcf05d155124b287f26b.jpg"}
+2025-06-18 08:45:45 | Target file: blogs.json
+2025-06-18 08:45:45 | Added new entry
+2025-06-18 08:45:45 | Write result: 301
+2025-06-18 08:45:45 | Write success
+2025-06-18 09:18:39 | Type: 'events'
+2025-06-18 09:18:39 | Raw input: {"title":"AMA Nubit","type":"ama","date":"2025-06-05","startTime":"09:00","endTime":"10:00","place":"Online5","description":"7ki3 733i "}
+2025-06-18 09:18:39 | Target file: events.json
+2025-06-18 09:18:39 | Added new entry
+2025-06-18 09:18:39 | Write result: 663
+2025-06-18 09:18:39 | Write success
+2025-06-18 09:32:52 | Type: 'events'
+2025-06-18 09:32:52 | Raw input: {}
+2025-06-18 09:32:52 | Target file: events.json
+2025-06-18 09:32:52 | Deleted index 1
+2025-06-18 09:32:52 | Write result: 447
+2025-06-18 09:32:52 | Write success
+2025-06-18 09:32:52 | Type: 'events'
+2025-06-18 09:32:52 | Raw input: {"title":"kinolj","type":"jointevent","date":"2025-05-22","startTime":"12:00","endTime":"13:00","place":"Online","description":"jbno;hjnikl"}
+2025-06-18 09:32:52 | Target file: events.json
+2025-06-18 09:32:52 | Added new entry
+2025-06-18 09:32:52 | Write result: 669
+2025-06-18 09:32:52 | Write success
+2025-06-18 09:33:02 | Type: 'events'
+2025-06-18 09:33:02 | Raw input: {}
+2025-06-18 09:33:02 | Target file: events.json
+2025-06-18 09:33:02 | Deleted index 2
+2025-06-18 09:33:02 | Write result: 447
+2025-06-18 09:33:02 | Write success
+2025-06-18 09:33:02 | Type: 'events'
+2025-06-18 09:33:02 | Raw input: {"title":"kinolj","type":"game","date":"2025-05-22","startTime":"12:00","endTime":"13:00","place":"Online","description":"jbno;hjnikl"}
+2025-06-18 09:33:02 | Target file: events.json
+2025-06-18 09:33:02 | Added new entry
+2025-06-18 09:33:02 | Write result: 663
+2025-06-18 09:33:02 | Write success

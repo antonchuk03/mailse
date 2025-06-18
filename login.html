@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Admin Panel</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+    <link rel="stylesheet" href="./css/private.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="login">
+        <header class="login-header">
+          <h1>Login to Admin Panel</h1>
+        </header>
+
+        <main>
+          <section class="login-section">
+            <form class="login-form" id="loginForm">
+              <label for="username">Username</label>
+              <input
+                type="text"
+                id="username"
+                placeholder="Enter your username"
+                required
+              />
+
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter your password"
+                required
+              />
+
+              <button type="submit">Login</button>
+            </form>
+            <p class="error-message" id="errorMessage">
+              Incorrect username or password!
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script src="./js/login.js"></script>
+    <script src="./js/verifyAdmin.js"></script>
+  </body>
+</html>

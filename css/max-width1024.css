@@ -1,0 +1,340 @@
+@media (max-width: 1024px) {
+  .logo-image {
+    width: 25px;
+    height: 25px;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .header-social a {
+    width: 20px;
+    height: 20px;
+  }
+
+  .spiderman-gif {
+    width: 200px;
+    height: 200px;
+    top: 55px;
+  }
+
+  .section {
+    min-height: 600px;
+  }
+
+  .home h2 {
+    font-size: 15px;
+    max-width: 350px;
+    padding: 25px 20px;
+    top: 18%;
+    right: 2%;
+  }
+
+  h1 {
+    font-size: 65px;
+  }
+
+  .title-p {
+    font-size: 17px;
+  }
+
+  h3 {
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+
+  .home-text p {
+    font-size: 13px;
+  }
+
+  .meows-one {
+    width: 132px;
+  }
+
+  .meows-one h2,
+  .meows-three h2 {
+    margin: 12px;
+    font-size: 30px;
+  }
+
+  .click-here-gif {
+    width: 250px;
+  }
+
+  .img-container {
+    width: 90px;
+    height: 90px;
+    top: 23.5%;
+    left: 45.5%;
+  }
+
+  .buttons {
+    margin: 25px 0;
+    padding: 8px 12px;
+  }
+
+  .secondary-button {
+    font-size: 11px;
+  }
+
+  p {
+    font-size: 12px;
+  }
+
+  .meows-modal {
+    max-width: 650px;
+  }
+
+  .meows-header h2 {
+    font-size: 30px;
+  }
+
+  .meows-header p {
+    font-size: 15px;
+  }
+
+  .meows-block {
+    padding: 10px;
+  }
+
+  .meows-modal-img {
+    width: 240px;
+  }
+
+  .meows-info {
+    max-width: 320px;
+    margin-left: 15px;
+    gap: 10px;
+  }
+
+  .meows-description {
+    font-size: 13px;
+    margin: 0 0 10px;
+  }
+
+  .meows-stats {
+    margin-top: 10px;
+    gap: 10px;
+  }
+
+  .stat {
+    padding: 10px;
+  }
+
+  .stat-label,
+  .stat-value {
+    font-size: 12px;
+  }
+
+  .profession-modal {
+    max-width: 450px;
+    max-height: 80vh;
+    padding: 20px;
+  }
+
+  .profession-modal h2 {
+    padding-bottom: 10px;
+    font-size: 20px;
+  }
+
+  .profession-benefits p {
+    margin: 5px 0;
+    font-size: 13px;
+  }
+
+  .partners-gif {
+    bottom: 17%;
+  }
+  .worksList,
+  .blogList {
+    max-width: 1024px;
+  }
+
+  .works-head,
+  .blog-head {
+    margin-bottom: 25px;
+  }
+
+  .work-card {
+    width: 250px;
+    height: 330px;
+  }
+
+  .work-card-title {
+    font-size: 16px;
+  }
+
+  .work-card-tech {
+    margin-bottom: 6px;
+    font-size: 8px;
+  }
+
+  .work-card-main-descrip {
+    font-size: 8px;
+    margin-bottom: 6px;
+  }
+
+  .viewDetailsBtn {
+    font-size: 10px;
+  }
+
+  .details-arrow {
+    width: 17px;
+    height: 17px;
+    margin-left: 0;
+  }
+
+  .work-modal,
+  .blog-modal {
+    margin: 7% auto;
+    max-width: 700px;
+    padding: 20px;
+  }
+
+  .workTitle {
+    font-size: 25px;
+  }
+
+  .crawling-cat {
+    width: 40px;
+    height: 60px;
+  }
+
+  .workImage,
+  .blogImage {
+    height: 70%;
+  }
+
+  .work-modal-text,
+  .work-modal-techlinks {
+    padding: 12px;
+  }
+
+  .work-modal-h3 {
+    font-size: 16px;
+  }
+
+  .workMainDescription,
+  .workDescription {
+    font-size: 12px;
+  }
+
+  .workDescription {
+    margin-top: 8px;
+  }
+
+  .workTechnologies {
+    font-size: 10px;
+  }
+
+  .workLinks {
+    font-size: 11px;
+  }
+
+  .events-filters select {
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .event-card {
+    max-width: 225px;
+    max-height: 225px;
+  }
+
+  .event-type {
+    font-size: 11px;
+  }
+
+  .event-title {
+    font-size: 20px;
+  }
+
+  .event-datetime,
+  .event-place,
+  .datetime-group {
+    font-size: 13px;
+  }
+
+  .event-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .event-description {
+    font-size: 14px;
+  }
+
+  .hiding-cat {
+    width: 75px;
+    height: 75px;
+  }
+
+  .blog-card {
+    width: 250px;
+    height: 310px;
+  }
+
+  .blog-card-image {
+    height: 120px;
+  }
+
+  .blog-card-content {
+    padding: 10px;
+  }
+
+  .blog-card-ctg {
+    font-size: 8px;
+  }
+
+  .blog-card-title {
+    font-size: 12px;
+  }
+
+  .blog-card-date p {
+    font-size: 10px;
+  }
+
+  .blog-svg {
+    width: 11px;
+    height: 11px;
+  }
+
+  .blog-card-info {
+    font-size: 11px;
+  }
+
+  .readMoreBtn {
+    font-size: 11px;
+    padding: 5px 13px;
+  }
+
+  .social-container {
+    max-width: 600px;
+    height: 200px;
+    gap: 40px;
+  }
+
+  .feedback h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .feedback p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .feedback button {
+    padding: 15px 25px;
+  }
+
+  .cat-runner img {
+    width: 90px;
+    height: 65px;
+  }
+}

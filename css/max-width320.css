@@ -1,0 +1,519 @@
+@media (max-width: 320px) {
+  .nav-links.active::after {
+    width: 80px;
+    height: 80px;
+  }
+
+  .header-social a {
+    width: 20px;
+    height: 15px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .spiderman-gif {
+    width: 100px;
+    height: 100px;
+    top: 55px;
+  }
+
+  .section {
+    min-height: 300px;
+    padding: 20px;
+  }
+
+  .home {
+    padding: 30px 10px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .home h2 {
+    font-size: 6px;
+    max-width: 100px;
+    padding: 5px;
+    top: 23%;
+  }
+
+  .home h2::after {
+    display: none;
+  }
+
+  .home-text {
+    padding: 7px;
+    margin: 0 30px;
+  }
+
+  h3 {
+    font-size: 8px;
+  }
+
+  .home-text p {
+    font-size: 5px;
+  }
+
+  .arrow-gif {
+    width: 60px;
+    height: 60px;
+  }
+
+  .meows-one {
+    width: 57px;
+  }
+
+  .meows-one h2,
+  .meows-three h2 {
+    font-size: 13px;
+  }
+
+  .click-here-gif {
+    width: 100px;
+    margin-left: 5px;
+  }
+
+  .img-container {
+    width: 40px;
+    height: 40px;
+    top: 13%;
+    left: 44%;
+  }
+
+  .meows-modal {
+    max-width: 250px;
+  }
+
+  .meows-cross svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .meows-header h2 {
+    font-size: 13px;
+  }
+
+  .meows-header p {
+    font-size: 7px;
+  }
+
+  .meows-block {
+    padding: 5px;
+    gap: 5px;
+  }
+
+  .meows-modal-img {
+    width: 90px;
+    height: 115px;
+  }
+
+  .meows-info {
+    max-width: 120px;
+  }
+
+  .meows-description,
+  .stat-label,
+  .stat-value {
+    font-size: 6px;
+  }
+
+  .profession-modal {
+    max-width: 200px;
+    max-height: 30vh;
+    padding: 5px;
+  }
+
+  .profession-cross {
+    top: 5px;
+    right: 5px;
+  }
+
+  .profession-cross svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .profession-modal h2 {
+    padding-bottom: 3px;
+    font-size: 11px;
+  }
+
+  .profesion-content {
+    gap: 15px;
+  }
+
+  .profession-benefits p {
+    font-size: 6px;
+  }
+
+  .buttons {
+    margin: 0 0 10px;
+  }
+
+  .secondary-button {
+    font-size: 6px;
+  }
+
+  .about-text {
+    padding: 7px;
+    width: 80%;
+  }
+
+  p {
+    font-size: 6px;
+  }
+
+  .partners-gif {
+    width: 30px;
+    height: 30px;
+    bottom: 22%;
+  }
+
+  .partners-friends {
+    font-size: 13px;
+  }
+
+  .partners-logo {
+    gap: 5px;
+    height: 80px;
+  }
+
+  .partners-list {
+    gap: 5px;
+  }
+
+  .circle-image {
+    width: 40px;
+  }
+
+  .circle-image a {
+    width: 35px;
+    height: 35px;
+  }
+
+  .circle-image span {
+    font-size: 4px;
+  }
+
+  .title-p {
+    font-size: 10px;
+  }
+
+  .worksList,
+  .blogList {
+    max-width: 320px;
+  }
+
+  .work-card,
+  .blog-card {
+    width: 120px;
+    height: 120px;
+  }
+
+  .work-card-content {
+    padding: 5px;
+  }
+
+  .work-card-title {
+    font-size: 8px;
+    margin-bottom: 3px;
+  }
+
+  .work-card-tech,
+  .work-card-main-descrip {
+    margin-bottom: 3px;
+    font-size: 5px;
+  }
+
+  .work-card-main-descrip {
+    padding: 3px;
+  }
+
+  .viewDetailsBtn {
+    font-size: 6px;
+    padding: 2px 7px;
+  }
+
+  .details-arrow {
+    width: 10px;
+    height: 10px;
+  }
+
+  .work-modal,
+  .blog-modal {
+    margin: 50% auto;
+    max-width: 250px;
+    max-height: 300px;
+    padding: 10px;
+  }
+
+  .modal-cross {
+    padding: 0 5px;
+  }
+
+  .work-cross {
+    left: 91%;
+  }
+
+  .modal-cross svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .workTitle {
+    font-size: 13px;
+  }
+
+  .crawling-cat {
+    width: 23px;
+    height: 35px;
+  }
+
+  .workImage,
+  .blogImage {
+    height: 120px;
+    margin-bottom: 5px;
+  }
+
+  .work-modal-content {
+    gap: 15px;
+  }
+
+  .work-modal-text,
+  .work-modal-techlinks {
+    padding: 5px;
+  }
+
+  .work-modal-h3 {
+    font-size: 9px;
+    margin-bottom: 3px;
+  }
+
+  .workMainDescription,
+  .workDescription {
+    font-size: 6px;
+    margin-bottom: 3px;
+  }
+
+  .workDescription {
+    margin-top: 0;
+  }
+
+  .workTechnologies {
+    font-size: 6px;
+    margin-bottom: 5px;
+  }
+
+  .work-modal-a {
+    gap: 3px;
+  }
+
+  .workLinks {
+    font-size: 6px;
+    padding: 3px 8px;
+  }
+
+  .workLinks svg {
+    width: 9px;
+    height: 9px;
+  }
+
+  .events-filters select {
+    padding: 3px;
+    font-size: 8px;
+  }
+
+  .eventsList {
+    gap: 10px;
+  }
+
+  .event-card {
+    max-width: 100px;
+    max-height: 100px;
+  }
+
+  .event-type {
+    font-size: 6px;
+  }
+
+  .event-title,
+  .event-description {
+    font-size: 7px;
+  }
+
+  .event-icon {
+    width: 7px;
+    height: 7px;
+  }
+
+  .event-datetime span,
+  .datetime-group span,
+  .event-description {
+    font-size: 5px;
+  }
+
+  .hiding-cat {
+    left: 40%;
+    width: 40px;
+    height: 40px;
+  }
+
+  .swiper-container {
+    max-width: 250px;
+    height: 150px;
+  }
+
+  .blog-card-image {
+    display: none;
+  }
+
+  .blog-card-content {
+    padding: 5px;
+  }
+
+  .blog-card-ctg {
+    font-size: 5px;
+    margin-bottom: 3px;
+  }
+
+  .blog-card-title {
+    font-size: 7px;
+    margin-bottom: 3px;
+  }
+
+  .blog-card-date {
+    gap: 5px;
+    margin-bottom: 3px;
+  }
+
+  .blog-card-date p {
+    font-size: 6px;
+  }
+
+  .blog-svg {
+    width: 6px;
+    height: 6px;
+  }
+
+  .blog-card-info,
+  .readMoreBtn {
+    font-size: 5px;
+  }
+
+  .blogCategories {
+    font-size: 5px;
+  }
+
+  .blogHeader {
+    margin-bottom: 3px;
+  }
+
+  .blogTitle {
+    font-size: 13px;
+    margin: 0 0 3px;
+  }
+
+  .blogDateRead {
+    gap: 10px;
+  }
+
+  .blog-modal-svg {
+    width: 7px;
+    height: 7px;
+  }
+
+  .blogDate,
+  .blogReadTime {
+    font-size: 7px;
+  }
+
+  .social-container {
+    max-width: 300px;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .social-icon a {
+    width: 40px;
+    height: 40px;
+  }
+
+  .social-icon svg {
+    width: 25px;
+    height: 20px;
+  }
+
+  .social-label {
+    font-size: 8px;
+    padding: 4px;
+    top: 50px;
+  }
+
+  .feedback {
+    width: 280px;
+  }
+
+  .feedbcak h2 {
+    font-size: 13px;
+  }
+
+  .feedback p {
+    font-size: 8px;
+  }
+
+  .feedback button {
+    padding: 6px 10px;
+    font-size: 8px;
+  }
+
+  .cat-runner {
+    animation: runLoop 8s linear infinite;
+  }
+
+  .cat-runner img {
+    width: 45px;
+    height: 35px;
+  }
+
+  .modal {
+    height: 250px;
+    max-width: 230px;
+    padding: 10px;
+  }
+
+  .modal-btn-close svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .modal h2 {
+    font-size: 11px;
+    margin: 0 0 3px;
+  }
+
+  .form-field {
+    margin-bottom: 5px;
+  }
+
+  .form-label,
+  .form-input {
+    font-size: 7px;
+    margin-bottom: 3px;
+  }
+
+  .form-input {
+    height: 20px;
+  }
+
+  .form-input.textarea {
+    height: 30px;
+  }
+
+  .form-button {
+    margin-top: 0;
+    font-size: 8px;
+    height: 25px;
+  }
+}
