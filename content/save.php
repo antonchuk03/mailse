@@ -5,92 +5,58 @@ ini_set('error_log', __DIR__ . '/save_error.log');
 
 header('Content-Type: application/json');
 
-/**
- * Проста функція для діагностичного логу.
- */
-function log_diag(string $msg): void
-{
-    /* no-op for production */
-}
-
-// ----- 1. Перевірка типу даних --------------------------------------------
-$type = $_GET['type'] ?? null;
-log_diag('Type param = ' . var_export($type, true));
-
 $allowedTypes = ['works', 'blogs', 'events'];
+$type = $_GET['type'] ?? null;
+
 if (!$type || !in_array($type, $allowedTypes, true)) {
-    log_diag('Invalid type');
-    echo json_encode(['success' => false, 'message' => 'Invalid type']);
+    http_response_code(400);
+    echo json_encode(
+        ['success' => false, 'message' => 'Invalid type'],
+        JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
+    );
     exit;
 }
 
-// ----- 2. Читаємо вхідні дані (крім delete / edit дозволяємо лише JSON) ----
-$rawInput = file_get_contents('php://input');
-log_diag('Raw input: ' . $rawInput);
+$raw = file_get_contents('php://input');
+$input = json_decode($raw, true);
 
-$input = json_decode($rawInput, true);
-if (!isset($_GET['delete'], $_GET['edit']) && !$input) {
-    log_diag('Invalid JSON or empty body');
-    echo json_encode(['success' => false, 'message' => 'Invalid JSON']);
+if (!is_array($input)) {
+    http_response_code(400);
+    echo json_encode(
+        ['success' => false, 'message' => 'Invalid JSON'],
+        JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
+    );
     exit;
 }
 
-// ----- 3. Готуємо директорію й файл ---------------------------------------
-$projectDir = __DIR__;
-
-if (!is_dir($projectDir)) {
-    // створюємо рекурсивно; 0775 — щоб веб-сервер мав доступ на запис
-    if (!mkdir($projectDir, 0775, true) && !is_dir($projectDir)) {
-        log_diag("Could not create directory $projectDir");
-        echo json_encode(['success' => false, 'message' => 'Server error']);
-        exit;
-    }
-    log_diag("Directory $projectDir created");
+$file = __DIR__ . "/$type.json";
+$entries = file_exists($file) ? json_decode(file_get_contents($file), true) : [];
+if (!is_array($entries)) {
+    $entries = [];
 }
 
-$file = $projectDir . "/$type.json";
-log_diag('Target file: ' . $file);
-
-// Читаємо поточний вміст, якщо є
-$data = file_exists($file) ? json_decode(file_get_contents($file), true) : [];
-if (!is_array($data)) {
-    log_diag('Corrupted JSON. Re-initialising.');
-    $data = [];
+$record = $input;
+if (isset($record['imagePath'])) {
+    $record['image'] = $record['imagePath'];
+    unset($record['imagePath']);
 }
 
-// ----- 4. CRUD-операції ----------------------------------------------------
-if (isset($_GET['delete'])) {
-    $idx = (int)$_GET['delete'];
-    if (isset($data[$idx])) {
-        array_splice($data, $idx, 1);
-        log_diag("Deleted index $idx");
-    } else {
-        log_diag("Index $idx not found for delete");
-    }
-} elseif (isset($_GET['edit'])) {
-    $idx = (int)$_GET['edit'];
-    if (isset($data[$idx])) {
-        $data[$idx] = $input;
-        log_diag("Edited index $idx");
-    } else {
-        log_diag("Index $idx not found for edit");
-    }
-} else {                // create
-    $data[] = $input;
-    log_diag('Added new entry');
-}
+$entries[] = $record;
 
-// ----- 5. Записуємо назад у файл ------------------------------------------
 $written = file_put_contents(
     $file,
-    json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
+    json_encode($entries, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
 );
 
-if ($written !== false) {
-    echo json_encode(['success' => true]);
-} else {
-    echo json_encode(['success' => false, 'message' => 'Failed to write JSON']);
+if ($written === false) {
+    http_response_code(500);
+    echo json_encode(
+        ['success' => false, 'message' => 'Failed to write JSON'],
+        JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
+    );
     error_log('[save] cannot write to ' . $file);
     exit;
 }
-?>
+
+echo json_encode(['success' => true], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+exit;
