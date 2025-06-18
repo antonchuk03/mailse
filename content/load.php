@@ -1,21 +1,33 @@
 <?php
+ini_set('display_errors', 0);
+ini_set('log_errors', 1);
+ini_set('error_log', __DIR__ . '/load_error.log');
+
 header('Content-Type: application/json');
 
-// Тип (works, blogs, events)
+$allowed = ['works', 'blogs', 'events'];
 $type = $_GET['type'] ?? null;
 
-if (!$type || !in_array($type, ['works', 'blogs', 'events'])) {
-    echo json_encode(['success' => false, 'message' => 'Invalid or missing type']);
+if (!$type || !in_array($type, $allowed, true)) {
+    http_response_code(400);
+    echo json_encode(
+        ['success' => false, 'message' => 'Invalid type'],
+        JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
+    );
     exit;
 }
 
-// Визначаємо файл
 $file = __DIR__ . "/$type.json";
 
-// Віддаємо вміст або порожній масив
 if (file_exists($file)) {
-    echo file_get_contents($file);
+    $content = file_get_contents($file);
+    $data = json_decode($content, true);
+    if (!is_array($data)) {
+        $data = [];
+    }
 } else {
-    echo json_encode([]);
+    $data = [];
 }
-?>
+
+echo json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+exit;
