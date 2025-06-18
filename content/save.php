@@ -17,7 +17,6 @@ if (!$type || !in_array($type, $allowedTypes, true)) {
     exit;
 }
 
-
 $deleteIndex = isset($_GET['delete']) && is_numeric($_GET['delete'])
     ? (int) $_GET['delete']
     : null;
@@ -47,24 +46,25 @@ if (!is_array($entries)) {
 // Handle delete request
 if ($deleteIndex !== null) {
     if (isset($entries[$deleteIndex])) {
-        array_splice($entries, $deleteIndex, 1);
+        unset($entries[$deleteIndex]);
+        $entries = array_values($entries);
     }
+
     $written = file_put_contents(
         $file,
         json_encode($entries, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE)
     );
 
     if ($written === false) {
+        error_log('[save] cannot write ' . $file);
         http_response_code(500);
         echo json_encode(
-            ['success' => false, 'message' => 'Failed to write JSON'],
-            JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
+            ['success' => false, 'message' => 'Failed to write JSON']
         );
-        error_log('[save] cannot write to ' . $file);
         exit;
     }
 
-    echo json_encode(['success' => true], JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+    echo json_encode(['success' => true]);
     exit;
 }
 
@@ -86,12 +86,9 @@ $written = file_put_contents(
 );
 
 if ($written === false) {
+    error_log('[save] cannot write ' . $file);
     http_response_code(500);
-    echo json_encode(
-        ['success' => false, 'message' => 'Failed to write JSON'],
-        JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE
-    );
-    error_log('[save] cannot write to ' . $file);
+    echo json_encode(['success' => false, 'message' => 'Failed to write JSON']);
     exit;
 }
 
